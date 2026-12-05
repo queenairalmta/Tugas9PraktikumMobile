@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "260259044060",
+    "project_id": "tugas9-90702",
+    "storage_bucket": "tugas9-90702.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:260259044060:android:6dbc776918baa52e76f219",
+        "android_client_info": {
+          "package_name": "com.example.tugas9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHLROth6aOu5Mt5pxn669Lwhd28-1G7ek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
